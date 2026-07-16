@@ -1,0 +1,4 @@
+Studenti ka dështuar provimin.
+Përgjigje të sakta: 11
+Përgjigje të gabuara: 9
+Pyetjet e gabuara: [1, 10, 11, 13, 14, 15, 16, 17, 18]
